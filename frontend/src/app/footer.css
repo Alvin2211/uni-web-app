@@ -1,0 +1,43 @@
+.footer_container{
+    display: flex;
+    padding: 5%;
+    border: solid black 3px;
+    position: relative;
+    background-color: #1c1f26;
+    gap: 10vw; ;
+    justify-content: space-between;
+    
+}
+.links_container{
+    margin: 10px;
+    color: white;
+    
+}
+
+.links{
+    list-style-type: disc;
+    gap: 2vh;
+}
+
+.contact{
+    list-style-type: disc;
+}
+.contact_container{
+    margin: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    
+}
+/* .map_container{
+    width: 200px;
+    height: 200px;
+} */
+
+.rights_container{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+}

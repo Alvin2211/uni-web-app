@@ -1,0 +1,27 @@
+[
+  {
+    "name": "hello",
+    "email": "alvin@ghmd",
+    "password": "$2b$10$K.1yd/Vq4G0GlLSFeQF1rOib4HktkLEmeW86Z2TnQ73LF4S4QSWjS"
+  },
+  {
+    "name": "alvin",
+    "email": "alvin@gmail.com",
+    "password": "$2b$10$NI1CD7yTjfA.LxOQJSCJ/eabBRlZgaG4zQ8idB/C9z92uVKw4h42O"
+  },
+  {
+    "name": "joiel",
+    "email": "joiel@gmail.com",
+    "password": "$2b$10$JYenScRHfgs5L0vavGcLDedvNdHzXOru4eq.FXuJFLpdGYKhkv4My"
+  },
+  {
+    "name": "Alvin Thomas",
+    "email": "alovin2211@gmail.com",
+    "password": "$2b$10$JpiGiY52NxiInMujCYk.l.msvX8pY04RoIFYgTbztGrPEoBWoXb9C"
+  },
+  {
+    "name": "hh",
+    "email": "ak@123",
+    "password": "$2b$10$tMYU.gTi84kR7eGT.WbB9.GwhXxBI7L52ZR49cCOvRj7T42xU4Hde"
+  }
+]

@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+  background-color: #1c1f26;
+  padding: 0.8rem 2rem;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.head1 p {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Navigation Links */
+.nav-links,
+.login-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.nav-links li a{
+  text-decoration: none;
+  color: #ddd;
+  font-size: 0.95rem;
+  transition: color 0.5s ease;
+}
+
+.login-links li a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 0.95rem;
+  transition: color 0.5s ease;
+  border:solid #fff 2px ;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.nav-links li a:hover{
+  color: #00d8ff;
+  text-decoration: underline;
+}
+.login-links li a:hover {
+  background: white;
+  color: black;
+  text-decoration: underline;
+}
+
+/* Responsive (optional) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .nav-links,
+  .login-links {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}

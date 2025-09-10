@@ -1,0 +1,29 @@
+.pdf{
+    width:3vw
+}
+
+.syllabus_container{
+    margin-top: 6vh;
+    align-items: center;
+}
+
+.syllabus_pdf{
+    display: flex;
+    justify-content: center;
+    column-gap: 3vw;
+    margin: 4vh;
+    
+}
+.syllabus_pdf a{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    /* justify-content: ; */
+    transition: transform 0.3s ease;
+    
+   
+}
+.syllabus_pdf a:hover{
+
+    transform: scale(1.3);
+}
